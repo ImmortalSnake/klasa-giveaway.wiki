@@ -2,6 +2,8 @@
 
 ### Manages all giveaways running in your bot
 
+Accessible using `client.giveawayManager`
+
 **Constructor**
 ```js
 new GiveawayManager(client)
@@ -23,7 +25,9 @@ An array of all running giveaways\
 
 ### GiveawayManager.provider *(Read Only)*
 Gets the provider being used by the giveaway manager\
-**Type**: [Provider> ](https://klasa.js.org/#/docs/klasa/v0.5.0/class/Provider)
+**Type**: [Provider](https://klasa.js.org/#/docs/klasa/v0.5.0/class/Provider)
+
+---------------------------------------------------------------------
 
 ## Methods
 
@@ -32,6 +36,7 @@ Initializes the GiveawayManager and restarts all giveaways
 
 **Returns**: Promise\<void\>
 
+---------------------------------------------------------------------
 ### *(async)* GiveawayManager.create(channel, rawData)
 Creates a giveaway in the given channel with the the given giveaway data 
 
@@ -51,7 +56,7 @@ client.giveawayManager.create(msg.channel, {
     winnerCount: 1
 });
 ```
-
+---------------------------------------------------------------------
 ### *(async)* GiveawayManager.delete(id)
 Deletes a giveaway with the given message id (sent by the bot). This giveaway will no longer be run
 
@@ -65,7 +70,7 @@ Deletes a giveaway with the given message id (sent by the bot). This giveaway wi
 ```js
 client.giveawayManager.delete('720919015068925974').catch(() => console.log());
 ```
-
+---------------------------------------------------------------------
 ### *(async)* GiveawayManager.end(id)
 Ends a giveaway with the given message id (sent by the bot). The giveaway gets finished and the winners are listed
 
@@ -80,6 +85,7 @@ Ends a giveaway with the given message id (sent by the bot). The giveaway gets f
 client.giveawayManager.end('720919015068925974').catch(() => console.log());
 ```
 
+---------------------------------------------------------------------
 ### *(async)* GiveawayManager.reroll(msg, data)
 Rerolls a finished giveaway with the given message and Reroll Data and returns an array of winners
 
@@ -95,5 +101,5 @@ Rerolls a finished giveaway with the given message and Reroll Data and returns a
 const winners = await client.giveawayManager.reroll(msg)
 msg.send(`🎉 **New winner(s) are**: ${winners.map(w => w.toString()).join(', ')}`)
 ```
-
+---------------------------------------------------------------------
 
