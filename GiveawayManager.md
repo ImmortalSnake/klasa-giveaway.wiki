@@ -21,7 +21,7 @@ The Discord Client\
 
 ### GiveawayManager.running
 An array of all running giveaways\
-**Type**: Array\<Giveaway\>
+**Type**: [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[Giveaway](https://github.com/ImmortalSnake/klasa-giveaway/wiki/Giveaway)\>
 
 ### GiveawayManager.provider *(Read Only)*
 Gets the provider being used by the giveaway manager\
@@ -34,7 +34,7 @@ Gets the provider being used by the giveaway manager\
 ### *(async)* GiveawayManager.init()
 Initializes the GiveawayManager and restarts all giveaways
 
-**Returns**: Promise\<void\>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<void\>
 
 ---------------------------------------------------------------------
 ### *(async)* GiveawayManager.create(channel, rawData)
@@ -45,7 +45,7 @@ Creates a giveaway in the given channel with the the given giveaway data
 | channel   | [TextChannel](https://discord.js.org/#/docs/main/master/class/TextChannel) | TextChannel where the giveaway will run |
 | rawData   | GiveawayCreateData | Data for the created giveaway |
 
-**Returns**: Promise\<null\>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<null\>
 
 **Example**
 ```js
@@ -64,7 +64,7 @@ Deletes a giveaway with the given message id (sent by the bot). This giveaway wi
 |-----------|------|-------------|
 | id   | [Snowflake](https://discord.js.org/#/docs/main/master/typedef/Snowflake) | ID of the giveaway to delete |
 
-**Returns**: Promise\<any\>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<any\>
 
 **Example**
 ```js
@@ -78,7 +78,7 @@ Ends a giveaway with the given message id (sent by the bot). The giveaway gets f
 |-----------|------|-------------|
 | id   | [Snowflake](https://discord.js.org/#/docs/main/master/typedef/Snowflake) | ID of the giveaway to end |
 
-**Returns**: Promise\<any\>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<any\>
 
 **Example**
 ```js
@@ -94,7 +94,7 @@ Rerolls a finished giveaway with the given message and Reroll Data and returns a
 | msg  | [KlasaMessage](https://klasa.js.org/#/docs/klasa/v0.5.0/class/KlasaMessage) | Giveaway Message to reroll |
 | data | GiveawayRerollData | Giveaway reroll options |
 
-**Returns**: Promise\<Array\<[GuildMember](https://discord.js.org/#/docs/main/master/class/GuildMember)\>\>
+**Returns**: [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)\<[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)\<[GuildMember](https://discord.js.org/#/docs/main/master/class/GuildMember)\>\>
 
 **Example**
 ```js
